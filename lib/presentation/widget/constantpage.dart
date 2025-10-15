@@ -1,0 +1,257 @@
+
+
+
+final List<DashBoardHistory> mockDashBoardHistoryList = [
+  DashBoardHistory(
+    id: "1",
+    userId: "101",
+    amount: "2500.00",
+    type: "credit",
+    paymentType: "transfer",
+    requestId: "REQ001",
+    reference: "REF10001",
+    status: "success",
+    narration: "Wallet funding",
+    balanceBefore: "10000.00",
+    balanceAfter: "12500.00",
+    paymentMethod: "Bank Transfer",
+    createdAt: DateTime.now().subtract(Duration(days: 1)),
+  ),
+   DashBoardHistory(
+    id: "1",
+    userId: "101",
+    amount: "2500.00",
+    type: "credit",
+    paymentType: "transfer",
+    requestId: "REQ001",
+    reference: "REF10001",
+    status: "success",
+    narration: "Wallet funding",
+    balanceBefore: "10000.00",
+    balanceAfter: "12500.00",
+    paymentMethod: "Bank Transfer",
+    createdAt: DateTime.now().subtract(Duration(days: 1)),
+  ),
+  
+  DashBoardHistory(
+    id: "2",
+    userId: "101",
+    amount: "1500.00",
+    type: "debit",
+    paymentType: "airtime",
+    requestId: "REQ002",
+    reference: "REF10002",
+    status: "success",
+    narration: "Airtime purchase (MTN)",
+    balanceBefore: "12500.00",
+    balanceAfter: "11000.00",
+    paymentMethod: "Wallet",
+    createdAt: DateTime.now().subtract(Duration(days: 2)),
+  ),
+  DashBoardHistory(
+    id: "3",
+    userId: "102",
+    amount: "5000.00",
+    type: "credit",
+    paymentType: "deposit",
+    requestId: "REQ003",
+    reference: "REF10003",
+    status: "success",
+    narration: "Bank deposit",
+    balanceBefore: "2000.00",
+    balanceAfter: "7000.00",
+    paymentMethod: "Bank Transfer",
+    createdAt: DateTime.now().subtract(Duration(days: 3)),
+  ),
+  DashBoardHistory(
+    id: "4",
+    userId: "103",
+    amount: "1000.00",
+    type: "debit",
+    paymentType: "data",
+    requestId: "REQ004",
+    reference: "REF10004",
+    status: "failed",
+    narration: "Data subscription (GLO)",
+    balanceBefore: "7000.00",
+    balanceAfter: "7000.00",
+    paymentMethod: "Wallet",
+    createdAt: DateTime.now().subtract(Duration(days: 4)),
+  ),
+  DashBoardHistory(
+    id: "5",
+    userId: "104",
+    amount: "12000.00",
+    type: "credit",
+    paymentType: "salary",
+    requestId: "REQ005",
+    reference: "REF10005",
+    status: "success",
+    narration: "Monthly salary",
+    balanceBefore: "500.00",
+    balanceAfter: "12500.00",
+    paymentMethod: "Bank Transfer",
+    createdAt: DateTime.now().subtract(Duration(days: 5)),
+  ),
+  DashBoardHistory(
+    id: "6",
+    userId: "105",
+    amount: "3000.00",
+    type: "debit",
+    paymentType: "electricity",
+    requestId: "REQ006",
+    reference: "REF10006",
+    status: "success",
+    narration: "Electricity bill (Ikeja Electric)",
+    balanceBefore: "15000.00",
+    balanceAfter: "12000.00",
+    paymentMethod: "Wallet",
+    createdAt: DateTime.now().subtract(Duration(days: 6)),
+  ),
+  DashBoardHistory(
+    id: "7",
+    userId: "106",
+    amount: "4500.00",
+    type: "credit",
+    paymentType: "bonus",
+    requestId: "REQ007",
+    reference: "REF10007",
+    status: "success",
+    narration: "Referral bonus",
+    balanceBefore: "12000.00",
+    balanceAfter: "16500.00",
+    paymentMethod: "System",
+    createdAt: DateTime.now().subtract(Duration(days: 7)),
+  ),
+  DashBoardHistory(
+    id: "8",
+    userId: "107",
+    amount: "2000.00",
+    type: "debit",
+    paymentType: "betting",
+    requestId: "REQ008",
+    reference: "REF10008",
+    status: "success",
+    narration: "Bet9ja wallet funding",
+    balanceBefore: "8000.00",
+    balanceAfter: "6000.00",
+    paymentMethod: "Wallet",
+    createdAt: DateTime.now().subtract(Duration(days: 8)),
+  ),
+  DashBoardHistory(
+    id: "9",
+    userId: "108",
+    amount: "7500.00",
+    type: "credit",
+    paymentType: "refund",
+    requestId: "REQ009",
+    reference: "REF10009",
+    status: "success",
+    narration: "Refund for failed transaction",
+    balanceBefore: "5000.00",
+    balanceAfter: "12500.00",
+    paymentMethod: "System",
+    createdAt: DateTime.now().subtract(Duration(days: 9)),
+  ),
+  DashBoardHistory(
+    id: "10",
+    userId: "109",
+    amount: "300.00",
+    type: "debit",
+    paymentType: "tv",
+    requestId: "REQ010",
+    reference: "REF10010",
+    status: "pending",
+    narration: "DSTV subscription",
+    balanceBefore: "12500.00",
+    balanceAfter: "9000.00",
+    paymentMethod: "Wallet",
+    createdAt: DateTime.now().subtract(Duration(days: 10)),
+  ),
+
+   DashBoardHistory(
+    id: "1",
+    userId: "101",
+    amount: "2500.00",
+    type: "credit",
+    paymentType: "transfer",
+    requestId: "REQ001",
+    reference: "REF10001",
+    status: "success",
+    narration: "Wallet funding",
+    balanceBefore: "10000.00",
+    balanceAfter: "12500.00",
+    paymentMethod: "Bank Transfer",
+    createdAt: DateTime.now().subtract(Duration(days: 1)),
+  ),
+];
+
+
+
+class DashBoardHistory {
+    final String id;
+    final String userId;
+    final String amount;
+    final String type;
+    final String paymentType;
+    final String requestId;
+    final String reference;
+    final String status;
+    final String narration;
+    final String balanceBefore;
+    final String balanceAfter;
+    final String paymentMethod;
+    final DateTime createdAt;
+   
+
+    DashBoardHistory({
+        required this.id,
+        required this.userId,
+        required this.amount,
+        required this.type,
+        required this.paymentType,
+        required this.requestId,
+        required this.reference,
+        required this.status,
+        required this.narration,
+        required this.balanceBefore,
+        required this.balanceAfter,
+        required this.paymentMethod,
+        required this.createdAt,
+     
+    });
+
+    factory DashBoardHistory.fromJson(Map<String, dynamic> json) => DashBoardHistory(
+        id: json["id"]!=null?json["id"].toString():"",
+        userId: json["user_id"]!=null?json["user_id"].toString():"",
+        amount: json["amount"]!=null?json["amount"].toString():"",
+        type: json["type"]!=null?json["type"].toString():"",
+        paymentType: json["payment_type"]!=null?json["payment_type"].toString():"",
+        requestId: json["request_id"]!=null?json["request_id"].toString():"",
+        reference: json["reference"]!=null?json["reference"].toString():"",
+        status: json["status"]!=null?json["status"].toString():"",
+        narration: json["narration"]!=null?json["narration"].toString():"",
+        balanceBefore: json["balance_before"]!=null?json["balance_before"].toString():"",
+        balanceAfter: json["balance_after"]!=null?json["balance_after"].toString():"",
+        paymentMethod: json["payment_method"]!=null?json["payment_method"].toString():"",
+        createdAt: json["created_at"]!=null?DateTime.parse(json["created_at"]):DateTime.now(),
+        
+    );
+
+    Map<String, dynamic> toJson() => {
+        "id": id,
+        "user_id": userId,
+        "amount": amount,
+        "type": type,
+        "payment_type": paymentType,
+        "request_id": requestId,
+        "reference": reference,
+        "status": status,
+        "narration": narration,
+        "balance_before": balanceBefore,
+        "balance_after": balanceAfter,
+        "payment_method": paymentMethod,
+        "created_at": createdAt.toIso8601String(),
+       
+    };
+}
